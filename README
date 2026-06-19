@@ -1,0 +1,157 @@
+# Sweet Recorder Tutor
+
+An interactive application designed to help beginners learn to play the recorder without requiring previous knowledge of sheet music.
+
+The application converts written note names into recorder fingerings, generates sheet music automatically, and allows exporting visual fingering diagrams for study or educational purposes.
+
+---
+
+# Features
+
+## Recorder Fingering Visualization
+
+- Displays the correct finger position for each note.
+- Updates the fingering dynamically while typing.
+- Supports natural notes, sharps, flats, and multiple octaves.
+- Simple visual representation for beginners.
+
+## Text to Recorder
+
+Write notes as text:
+
+```
+do re mi fa sol la si
+```
+
+and instantly see the corresponding fingering.
+
+No sheet music knowledge required.
+
+---
+
+## Sheet Music Generation
+
+Automatically converts note sequences into sheet music.
+
+Useful for:
+
+- Practice exercises
+- Educational material
+- Recorder lessons
+- Music transcription
+
+---
+
+## Image Export
+
+Export fingering diagrams as images for:
+
+- Worksheets
+- Presentations
+- Tutorials
+- Social media
+- Classroom material
+
+---
+
+## Educational Focus
+
+Designed for:
+
+- Music teachers
+- Elementary students
+- Self-learning
+- Recorder beginners
+
+---
+
+# Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/YOUR_USERNAME/RecorderTutor.git
+```
+
+Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+Run the application:
+
+```bash
+python main.py
+```
+
+---
+
+# Main Features
+
+- Real-time fingering visualization
+- Automatic sheet music generation
+- Text-based note input
+- Fingering image export
+- Beginner-friendly interface
+- Lightweight and offline
+
+---
+
+# Example
+
+Input:
+
+```
+do re mi fa sol la si do
+```
+
+The application will:
+
+- Display each fingering
+- Generate the corresponding sheet music
+- Allow exporting the fingering diagrams
+
+---
+
+# Project Structure
+
+```
+RecorderTutor/
+
+├── assets/
+├── images/
+├── fonts/
+
+├── main.py
+├── generator.py
+├── recorder.py
+├── exporter.py
+
+├── requirements.txt
+├── README.md
+└── LICENSE
+```
+
+---
+
+# Future Features
+
+- MIDI playback
+- Audio generation
+- Interactive practice mode
+- Automatic mistake detection
+- MusicXML export
+- PDF export
+
+---
+
+# License
+
+MIT License
+
+---
+
+# Author
+
+Created by TrueYahir.
